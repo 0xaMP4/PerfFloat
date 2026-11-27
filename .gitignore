@@ -1,0 +1,13 @@
+# Build output
+dist/
+build/
+*.spec
+# Python
+.venv/
+venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+# Captures in the project root
+/*.png

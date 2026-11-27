@@ -1,0 +1,83 @@
+PerfFloat Freeware License
+Version 1.0
+
+Copyright (c) 2026 0xA. All rights reserved.
+
+PerfFloat ("the Software") is freeware: it is free to download and use, but
+it is not open source. The author, 0xA, keeps all rights not expressly
+granted below.
+
+Official source of the Software:
+  - https://github.com/0xaMP4/PerfFloat (Releases page)
+
+
+1. USE
+
+You may download and use the Software free of charge, on any number of
+computers, for personal or professional purposes, including inside a
+company.
+
+
+2. SHARING
+
+You may give copies of the official, unmodified program file to other
+people, provided that:
+  a. the file is exactly as published on the official source;
+  b. you do not ask for any payment or anything in return;
+  c. you do not wrap it in an installer, download manager, bundle or
+     advertising;
+  d. this licence stays with it (a link to the official source is enough).
+
+Pointing people to the official source is always preferred.
+
+
+3. WHAT IS NOT ALLOWED
+
+Without written permission from the author, you may not:
+  a. sell, rent, lend or sublicense the Software, or charge for access to it;
+  b. distribute a modified version of the Software, or any work based on it;
+  c. publish the Software under another name, or use the name "PerfFloat"
+     or "0xA" for another product or for a modified version;
+  d. remove or change the copyright notice, this licence or the credits.
+
+
+4. SOURCE CODE
+
+The source code is published so that anyone can see how the Software works
+and check that it is safe. You may read it, build it yourself and change it
+for your own private use. You may not publish or distribute changed versions
+(see section 3). Bug reports and suggestions are welcome through the official
+GitHub repository; by sending a code contribution, you allow the author to
+use it in the Software under this licence.
+
+
+5. THIRD-PARTY COMPONENTS
+
+The Software includes components made by others (Python and Tcl/Tk). Each is
+distributed under its own licence, listed in THIRD-PARTY-NOTICES.md and
+copied in the "licenses" folder. Nothing in this licence limits the rights
+those licences give you over their components.
+
+
+6. NO WARRANTY
+
+The Software is provided "as is", without warranty of any kind, express or
+implied, including the warranties of merchantability, fitness for a
+particular purpose and non-infringement. The figures it shows are read from
+Windows and given for information only. To the fullest extent permitted by
+law, the author is not liable for any damage or loss arising from the use or
+the inability to use the Software.
+
+
+7. END OF THE LICENCE
+
+This licence ends automatically if you do not follow it. You must then stop
+using and sharing the Software.
+
+
+8. APPLICABLE LAW
+
+This licence is governed by French law.
+
+
+Questions and permission requests: through https://0xa.fr
